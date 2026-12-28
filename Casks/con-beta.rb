@@ -1,13 +1,13 @@
 cask "con-beta" do
-  version "0.1.0-beta.248"
+  version "0.1.0-beta.249"
 
   on_arm do
-    sha256 "9cab79ebd2fa2a80e82ca0a860e1e55e9809f8aa6f10cc6065fe703ab7bb5b77"
+    sha256 "efdbd7fbf872e42ab26c619346f7fa454f41775e36bf991a2f2065eff14308a3"
     url "https://github.com/nowledge-co/con-terminal/releases/download/v#{version}/con-Beta-#{version}-macos-arm64.dmg"
   end
 
   on_intel do
-    sha256 "dafe6be6d041caf7ace3d5a8fb76ce064f424a0e09e4578bf31c0d5961e1bd9c"
+    sha256 "a2a48e4ded9dfbce30ae7daf0c2310c30040a4a7c111a53967780d15f10aede6"
     url "https://github.com/nowledge-co/con-terminal/releases/download/v#{version}/con-Beta-#{version}-macos-x86_64.dmg"
   end
 
